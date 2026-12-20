@@ -42,6 +42,12 @@ The starting point for this collection is:
   - Audits whether weight readers recognize represented functions when function-preserving neuron permutations and positive ReLU rescalings change raw tensor coordinates.
   - A useful replication and evaluation reference for claims about LLM weight understanding.
 
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** — arXiv:2612.04093, 2026 (preprint).
+  - LLM editors try to fix 65 faulty domain classifiers (ResNet-18, DistilBERT, MLP) by editing their weights, while labeled examples, tool access and fault disclosure are varied.
+  - Citation status: cites the starter blog (Takehi et al., 2026) in its references.
+  - [Code and data](https://github.com/HeartyHaven/Bench-DoReMi)
+  - Caveat: small classifiers with constructed faults, one run per editor and condition; not independently reproduced.
+
 ## Papers Citing the Starter Blog
 
 The following papers or preprints are candidates for this section because public manuscript text, repositories, or project documentation cite or discuss the starter blog.
@@ -50,6 +56,7 @@ The following papers or preprints are candidates for this section because public
 | --- | --- | --- |
 | [Interpretable weight-space programming builds transparent transformers and brain encoding models](https://arxiv.org/abs/2611.18114) | arXiv:2611.18114 | Related concurrent approach; public project documentation distinguishes iWSP from the MIT CSAIL Sparks blog. |
 | [WeightCode: Installing New Capabilities into Neural Networks via Weight Programming](https://arxiv.org/abs/2611.25476) | arXiv:2611.25476 | Cites the Sparks of Weight-Space Programming blog as related direct weight-editing work. |
+| [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) | arXiv:2612.04093 | Cites the Sparks of Weight-Space Programming blog as prior work on LLMs editing network weights directly. |
 
 > Before adding a citation row, verify it in the paper PDF or arXiv source rather than relying only on a blog, README, GitHub summary, or model card.
 
