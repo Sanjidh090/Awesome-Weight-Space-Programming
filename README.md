@@ -11,6 +11,8 @@ This repository distinguishes peer-reviewed papers and arXiv preprints from blog
 - [Starter](#starter)
 - [Papers on Direct Weight-Space Programming](#papers-on-direct-weight-space-programming)
 - [Papers Citing the Starter Blog](#papers-citing-the-starter-blog)
+- [Empirical Evaluations and Replications](#empirical-evaluations-and-replications)
+- [Projects and Open Artifacts](#projects-and-open-artifacts)
 - [Weight-Space Representation and Weight Reading](#weight-space-representation-and-weight-reading)
 - [Weight Generation and Constructed Networks](#weight-generation-and-constructed-networks)
 - [Related Model Editing](#related-model-editing)
@@ -48,6 +50,16 @@ The starting point for this collection is:
   - [Code and data](https://github.com/HeartyHaven/Bench-DoReMi)
   - Caveat: small classifiers with constructed faults, one run per editor and condition; not independently reproduced.
 
+- **[Weight-Space Programming for Medical Imaging: Do We Still Need Training Data?](https://arxiv.org/abs/2611.12066)** — arXiv:2611.12066, 2026 (preprint).
+  - Evaluates language-model-written CNN weights on seven medical-imaging classification tasks, with trained-network and zero-shot baselines.
+  - [Code, prompts, weights, and results](https://github.com/MaximilianLindholz/weight-space-programming-medical)
+  - Caveat: small CNNs and task-specific datasets; this is a preprint, not a peer-reviewed publication.
+
+- **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432)** — arXiv:2612.41432, 2026 (preprint).
+  - Reports language-model-written, repeatedly applied transformer weights for algorithmic tasks, with released weights, prompts, and runnable demos.
+  - [Code and artifacts](https://github.com/mbzuai-oryx/LoopedWSP)
+  - Caveat: results are reported by the authors; independent replication is separate evidence.
+
 ## Papers Citing the Starter Blog
 
 The following papers or preprints are candidates for this section because public manuscript text, repositories, or project documentation cite or discuss the starter blog.
@@ -59,6 +71,30 @@ The following papers or preprints are candidates for this section because public
 | [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) | arXiv:2612.04093 | Cites the Sparks of Weight-Space Programming blog as prior work on LLMs editing network weights directly. |
 
 > Before adding a citation row, verify it in the paper PDF or arXiv source rather than relying only on a blog, README, GitHub summary, or model card.
+
+## Empirical Evaluations and Replications
+
+- **[Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841)** — Ali Sharifi-Zarchi and Amir Bahmani, arXiv:2611.37841, 2026 (preprint).
+  - Introduces WEBench, a 210-task benchmark spanning network construction, repair, merging, compression, and verification.
+  - [Benchmark tasks, harness, and reported results](https://github.com/StanfordBioinformatics/WEBench)
+  - Caveat: benchmark conclusions are those reported by the preprint; inspect task definitions and scoring criteria when comparing results.
+
+- **[Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097)** — Xinye Yang, Yuli Wang, and Harrison Bai, arXiv:2611.38097, 2026 (preprint).
+  - Re-examines weight edits for reasoning models and separates newly solved problems from answers recovered by changing decoding behavior.
+  - [Paper project, outputs, and analysis code](https://github.com/Yangxinyee/steering-out-of-the-loop)
+  - Caveat: a preprint's evaluation and conclusions should be read alongside its released protocols and baselines.
+
+- **[Initial Controlled Studies of Weight Space Programming in Biological Foundation Models](https://arxiv.org/abs/2612.02470)** — Daanish Qureshi et al., arXiv:2612.02470, 2026 (preprint).
+  - Tests weight edits and network construction on biological foundation-model tasks, with explicit simple baselines and released experiment records.
+  - [Code, prompts, logs, and edits](https://github.com/daanishaqureshi/weight-space-biology)
+  - Caveat: the authors describe these as initial controlled studies and do not claim new biological findings.
+
+## Projects and Open Artifacts
+
+- **[AHA: Weight-Space Programming Without LLMs](https://github.com/Eppy-EpHard/AHA)** — project and experiment artifacts, 2026.
+  - Builds rank-one weight edits from a model's own sampled outputs and a linear program, without an external language model or gradient-based training.
+  - [Project write-up](https://haithamb.github.io/aha/)
+  - Status: the repository presents this as a project/blog release; do not treat it as a peer-reviewed paper.
 
 ## Weight-Space Representation and Weight Reading
 
@@ -73,8 +109,6 @@ The following papers or preprints are candidates for this section because public
 - **[Equivariant Deep Weight Space Alignment](https://arxiv.org/abs/2310.13397)** — Aviv Navon et al., ICML 2024.
   - Learns network alignments under permutation symmetries, relevant to comparing parameter representations.
   - [Code](https://github.com/AvivNavon/deep-align)
-
-- **[Deep Neural Networks as Point Clouds](https://arxiv.org/abs/2101.08031)** — Balazs? add verified authors and venue. <!-- Replace or remove if citation metadata has not been verified. -->
 
 ## Weight Generation and Constructed Networks
 
@@ -104,7 +138,7 @@ These papers are useful baselines or mechanisms, but their algorithms are genera
   - Localizes factual associations and updates them through targeted feed-forward weight edits.
   - [Code](https://github.com/kmeng01/rome)
 
-- **[Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089)** — Gabriel Ilharco et al., ICLR 2023.
+- **[Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089)** — Gabriel Ilharco et al., [ICLR 2023](https://openreview.net/forum?id=6t0Kwf8-jrj).
   - Forms and combines task vectors from fine-tuned weight differences.
   - [Code](https://github.com/mlfoundations/task_vectors)
 
